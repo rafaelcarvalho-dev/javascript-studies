@@ -1,0 +1,17 @@
+{
+    "name": "javascript-studies",
+    "version": "1.0.0",
+    "description": "JavaScript self-study exercises in Node.js: functions, objects, arrays, async/await and more.",
+    "type": "module",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/rafaelcarvalho-dev/javascript-studies.git"
+    },
+    "keywords": ["javascript", "nodejs", "exercises", "learning"],
+    "author": "Rafael da Silva de Carvalho",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/rafaelcarvalho-dev/javascript-studies/issues"
+    },
+    "homepage": "https://github.com/rafaelcarvalho-dev/javascript-studies#readme"
+}
